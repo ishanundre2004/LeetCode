@@ -5,7 +5,6 @@ public:
         for(auto& it : words){
             str += it;
             if(str == s) return true;
-            if(str.length() > s.length()) return false;
         }
         return false;
     }
